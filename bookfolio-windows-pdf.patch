@@ -1,0 +1,46 @@
+diff --git a/bookgen/export.py b/bookgen/export.py
+index da52331..d3d9454 100644
+--- a/bookgen/export.py
++++ b/bookgen/export.py
+@@ -10,7 +10,8 @@ import logging
+ import os
+ import re
+ import sys
+-from urllib.parse import unquote, urlparse
++from urllib.parse import urlparse
++from urllib.request import url2pathname
+ 
+ from .pdf import FONT_DIR, book_html
+ 
+@@ -24,7 +25,7 @@ def only(figures=""):
+ 
+     def fetch(url, *args, **kwargs):
+         parsed = urlparse(url)
+-        path = os.path.realpath(unquote(parsed.path))
++        path = os.path.realpath(url2pathname(parsed.path))
+         folder, name = os.path.split(path)
+         if parsed.scheme == "file" and (folder == os.path.realpath(FONT_DIR) or (figures and folder == os.path.realpath(figures) and FIGURE_FILE.fullmatch(name))):
+             return default_url_fetcher(url, *args, **kwargs)
+diff --git a/bookgen/pdf.py b/bookgen/pdf.py
+index 96ea1d2..a819bca 100644
+--- a/bookgen/pdf.py
++++ b/bookgen/pdf.py
+@@ -3,6 +3,7 @@
+ import html
+ import os
+ import re
++from pathlib import Path
+ from urllib.parse import urlparse
+ 
+ import markdown
+@@ -225,8 +226,8 @@ def book_html(text, kind=""):
+         number = f'<span class="num">{chapter.group(1)}</span>' if chapter else ""
+         contents.append(f'<li class="{"" if chapter else "front"}"><a href="#{anchor}">{number}{html.escape(name)}</a></li>')
+     toc = '<section class="contents"><h2>Contents</h2><ol>' + "\n".join(contents) + "</ol></section>"
+-    css = CSS.replace("{font}", "file://" + os.path.join(FONT_DIR, "EBGaramond.ttf")).replace(
+-        "{italic}", "file://" + os.path.join(FONT_DIR, "EBGaramond-Italic.ttf")
++    css = CSS.replace("{font}", Path(FONT_DIR, "EBGaramond.ttf").as_uri()).replace(
++        "{italic}", Path(FONT_DIR, "EBGaramond-Italic.ttf").as_uri()
+     )
+     return (
+         f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(title)}</title>'

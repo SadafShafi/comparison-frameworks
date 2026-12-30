@@ -1,0 +1,35 @@
+# One environment (.venv, Python 3.12) for every app in this folder.
+# Install:  .venv\Scripts\python -m pip install -r requirements-all.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# Left out: vllm (LongWriter/vllm_inference.py), which does not run on Windows.
+
+# open-search
+-r open-search/requirements.txt
+
+# storm, Book-Folio (branch "book") and storm_book
+-r storm/requirements.txt
+-r Book-Folio/storm_book/requirements.txt
+
+# Book-Folio (branch "main", bookgen)
+anyio
+Markdown
+mcp
+requests
+starlette
+transformers
+weasyprint
+
+# LongWriter
+-r LongWriter/requirements.txt
+gradio
+matplotlib
+
+# WriteHERE
+-r WriteHERE/requirements.txt
+
+# Demo web pages of storm and Book-Folio (branch "book")
+-r storm/frontend/demo_light/requirements.txt
+psutil
+
+# Limits found by testing
+weasyprint<69     # bookgen imports default_url_fetcher, which version 70 no longer has
+pyarrow<21        # newer versions need numpy 2, but the demo pages' streamlit needs numpy 1.26

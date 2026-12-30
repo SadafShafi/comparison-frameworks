@@ -1,0 +1,153 @@
+# Immediate Physiological and Cellular Responses
+## Cellular Stress-Response Pathways
+### Apoptosis versus autophagy in symbiont removal
+### Regulation of pro-apoptotic genes (e.g., pa-BAK downregulation)
+### Caspase-3 activity and acid phosphatase dynamics during heat stress
+### Bcl-2 inhibitor effects on thermal tolerance
+## Photosynthetic Capacity and Carbon Assimilation
+### Maintenance of photosynthetic capacity in residual symbionts
+### Exogenous carbon utilization through zooplankton feeding
+### Carbon fixation and allocation tracking using isotopic labeling
+## Energy Reserve Dynamics
+### Lipid, protein, and carbohydrate depletion patterns
+### Mycosporine-like amino acid (MAA) concentration changes
+### Temporal recovery of biochemical composition in adult tissues
+### Energy reserve impacts on reproductive output and fecundity
+## Calcification and Skeletal Recovery
+### Resumption of calcification rates post-bleaching
+### Species-specific calcification recovery timelines
+### Cumulative damage from repeat bleaching events
+# Symbiont Repopulation and Community Dynamics
+## Mechanisms of Symbiont Recovery
+### Proliferation of residual endogenous symbionts
+### Uptake of exogenous symbionts from the environment
+### Contact-mediated symbiont transfer between coral colonies
+### Timeline of symbiont density recovery (e.g., 78.3% recovery within 18 months)
+## Symbiont Community Shifts
+### Acquisition of heat-tolerant Symbiodiniaceae types
+### Environmental symbiont prevalence on resilient reefs
+### Seasonal fluctuations in symbiont biomass
+### Adaptive dysbiosis and microbiome restructuring
+## Microbial Interactions During Recovery
+### Beneficial bacterial communities in recovering corals
+### Rhizobiales, Oceanospirillales, Flavobacteriales, and Alteromonadales abundance
+### Microbial buffering of holobiont homeostasis
+### Pathogen enrichment and microbial feedbacks in stressed corals
+# Heterotrophy and Nutritional Plasticity
+## Heterotrophic Feeding Mechanisms
+### Zooplankton capture and particulate organic matter ingestion
+### Maintenance of tissue micronutrient pools (copper, zinc, boron, calcium, magnesium)
+### Feeding frequency effects on lipid storage and energy reserves
+### Stable isotope tracking of heterotrophic carbon assimilation
+## Nutrient Cycling and Allocation
+### Drawdown of tissue micronutrients without heterotrophic input
+### Intermittent starvation and lipid storage strategies
+### Carbon and nitrogen isotopic signatures in recovering tissues
+### Translocation of heterotrophically acquired nutrients to symbionts
+# Biogeochemical Changes in the Water Column
+## Dissolved Organic Matter Dynamics
+### Thermal stress effects on DOM flux from corals
+### Compositional changes in DOM exudates from bleached corals
+### Bacterioplankton growth stimulation and copiotroph enrichment
+### Oxygen depletion and microbial community shifts
+## Elemental and Isotopic Tracers
+### Mg/Ca, U/Ca, and Ba/Ca ratios in coral skeletons
+### Boron isotope stability as a seawater pH proxy
+### Elemental proxies for bleaching stress and recovery
+# Ecological Indicators of Recovery
+## Recruitment and Juvenile Coral Dynamics
+### Larval settlement and survival as recovery bottlenecks
+### Juvenile coral density as an early recovery indicator
+### Species diversity of new settlers
+### Recruitment failure at mid-to-high algal abundance
+## Herbivore Populations and Algal Control
+### Parrotfish and sea urchin grazing activity
+### Herbivory thresholds for macroalgal escape
+### Context-dependent herbivore effects across reef types
+### Bioerosion trade-offs from increased parrotfish populations
+## Structural Complexity and Habitat Recovery
+### Rugosity index changes following bleaching
+### Coral growth versus bioerosion rates in dead skeletons
+### Boring sponge infestation and reef framework degradation
+### Crustose coralline algae colonization and coral settlement promotion
+## Adult Colony Survival and Regrowth
+### Partial mortality and tissue regeneration at colony margins
+### Re-coloration and zooxanthellae repopulation signs
+### Persistence of massive coral species (e.g., Montastraea annularis complex)
+# Temporal Dynamics of Recovery
+## Immediate Phase (Days to Weeks)
+### Tissue-sloughing and mortality under extreme heat
+### Symbiont loss and chlorophyll reduction
+### Critical survival thresholds
+## Short-Term Recovery (1.5 to 11 Months)
+### Species-specific recovery of chlorophyll and energy reserves
+### Calcification resumption in resilient species
+### Cumulative damage effects in sensitive species
+## Medium-Term Recovery (1 to 5 Years)
+### Coral cover return to pre-bleaching levels
+### Community composition shifts and diversity rebuilding
+### Herbivore population responses and habitat complexity changes
+## Long-Term Recovery (5 to 12+ Years)
+### Full ecosystem recovery timelines (e.g., 9–12 years after 1998 event)
+### Larval supply limitations on recovery speed
+### Multi-season recovery of biochemical composition in gametes
+### Depth-dependent recovery patterns (e.g., Chagos Archipelago)
+# Variability in Recovery Trajectories
+## Geographic and Latitudinal Variation
+### High-latitude reef recovery patterns (Chagos Archipelago)
+### Caribbean reef recovery challenges and phase shifts
+### Indo-Pacific versus Atlantic recovery dynamics
+## Disturbance Regimes and Recovery Windows
+### Single versus repeat bleaching events
+### Cyclone and typhoon interactions with bleaching recovery
+### Shorter recovery windows and unstable rubble beds
+### Compound stressors (heatwaves plus disease outbreaks)
+## Site-Specific Factors
+### Local human disturbance impacts on recovery capacity
+### Marine protected area effectiveness
+### Reef type differences (granitic, carbonate, patch reefs)
+### Depth-specific recovery homogenization
+# Genetic and Adaptive Mechanisms
+## Host Genetic Responses
+### Individual variation in heat tolerance thresholds
+### Genetic basis of bleaching resistance
+### Downregulation of death-promoting genes
+## Cross-Generational Responses
+### Biochemical composition transfer to gametes
+### Lipid and protein reductions in offspring
+### MAA concentrations in eggs versus maternal tissues
+### Recovery of gamete quality by second spawning season
+## Assisted Evolution Potential
+### Selective breeding for thermal tolerance
+### Probiotic treatments and microbiome manipulation
+### Genetic modification and gene editing approaches
+### Limitations in predicting adaptive capacity
+# Phase Shifts and Alternative Stable States
+## Macroalgal Dominance
+### Turf-algal-sediment (TAS) dominated states
+### Sargassaceae recovery and coral recruitment inhibition
+### Algal competition mechanisms and persistence
+## Herbivore-Algal-Coral Interactions
+### Top-down versus bottom-up control of algal abundance
+### Herbivory thresholds and macroalgal escape
+### Parrotfish biomass and macroalgae decline relationships
+## Irreversibility and Lock-in Effects
+### Conditions preventing coral recovery
+### Rubble bed persistence and structural instability
+### Boring sponge infestation and framework destruction
+### Time since disturbance effects on juvenile coral growth
+# Monitoring and Assessment Methods
+## Biogeochemical Indicators
+### Chlorophyll a measurements and photosynthetic capacity
+### Tissue carbon and nitrogen isotope analysis
+### Energy reserve quantification (lipids, proteins, carbohydrates)
+### Micronutrient concentration monitoring
+## Ecological Survey Techniques
+### Juvenile coral density assessments
+### Rugosity and structural complexity measurements
+### Herbivore biomass and grazing scar documentation
+### Symbiont community characterization
+## Remote Sensing and Predictive Tools
+### Satellite thermal stress monitoring
+### Predictive models for recovery trajectories
+### Integration of local
